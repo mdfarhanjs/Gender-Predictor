@@ -41,7 +41,7 @@ def predict_gender():
 		if name=="q":
 			break
 		if len(name)<3:
-			print "name too short"
+			print "name too short it should be more than 3 characters"
 		else:
 			print classifier.classify(genderFeature(name))
 
